@@ -178,7 +178,7 @@ window.CYBERCAMP_SCHEDULE = {
     "when-ai-agents-become-the-attacker-identity-hijacking-across-autonomous-workflows": "https://cybercamp.ai/slides/when-ai-agents-become-the-attacker.pdf",
     "99-accuracy-still-hijacked-lessons-from-building-a-custom-prompt-injection-gate": "https://cybercamp.ai/slides/99-percent-accuracy-still-hijacked.pdf",
     "shadow-it-2-0-kenneth-accidentally-became-a-vendor": "https://cybercamp.ai/slides/shadow-it-2-0.pdf",
-    "poison-the-well-real-world-context-poisoning-attacks-against-ai-agents": "https://cybercamp.ai/slides/poison-the-well",
+    "poison-the-well-real-world-context-poisoning-attacks-against-ai-agents": "https://cybercamp.ai/slides/poison-the-well.pdf",
     "ai-pentesting-hype-or-reality-lessons-from-building-an-autonomous-pentesting-solution": "https://cybercamp.ai/slides/ai-pentesting-hype-or-reality.pdf",
     "read-everything-send-nothing-i-gave-an-ai-agent-my-life": "https://cybercamp.ai/slides/read-everything-send-nothing.pdf",
     "trust-me-bro-social-engineering-the-ai-agent-loop": "https://cybercamp.ai/slides/trust-me-bro.pdf",
@@ -204,6 +204,7 @@ window.CYBERCAMP_SCHEDULE = {
     "ai-security-survival-playbook-a-practical-guide": "https://youtu.be/U6fOLmHca9w",
     "when-ai-agents-become-the-attacker-identity-hijacking-across-autonomous-workflows": "https://youtu.be/GwCiBu8ZOA8",
     "ai-pentesting-hype-or-reality-lessons-from-building-an-autonomous-pentesting-solution": "https://youtu.be/wAiVJDlYDmk",
+    "the-unconstrained-machine-why-ai-keeps-behaving-badly-exactly-as-designed": "https://youtu.be/xo2QtIbLpb0",
   },
 
   breaks: [
