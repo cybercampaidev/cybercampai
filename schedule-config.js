@@ -189,7 +189,8 @@ window.CYBERCAMP_SCHEDULE = {
     "how-our-good-instincts-let-ai-agents-escape-reality": "https://cybercamp.ai/slides/how-our-good-instincts-let-ai-agents-escape-reality.pdf",
     "the-scanner-said-clean-we-ran-it-again-stochastic-false-negatives-in-vulnerability-detection": "https://cybercamp.ai/slides/the-scanner-said-clean.pdf",
     "evolution-of-offensive-ai-from-first-prompt-to-autonomous-hacking": "https://cybercamp.ai/slides/evolution-of-offensive-ai.pdf",
-    "ai-security-survival-playbook-a-practical-guide": "https://cybercamp.ai/slides/ai-security-survival-playbook.pdf"
+    "ai-security-survival-playbook-a-practical-guide": "https://cybercamp.ai/slides/ai-security-survival-playbook.pdf",
+    "closing-the-loop-building-a-shared-memory-for-your-organisation-s-ai": "https://cybercamp.ai/slides/closing-the-loop.pdf"
   },
 
 
